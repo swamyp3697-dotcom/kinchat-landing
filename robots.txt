@@ -1,4 +1,4 @@
-# robots.txt for KinChat — https://kinchat.io
+# robots.txt for KinChat — https://kinchat.in
 # Family Tree Builder & Family Communication Platform
 
 User-agent: *
@@ -43,4 +43,4 @@ Allow: /*.svg$
 Crawl-delay: 1
 
 # Sitemap location
-Sitemap: https://kinchat.io/sitemap.xml
+Sitemap: https://kinchat.in/sitemap.xml
